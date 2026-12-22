@@ -4384,7 +4384,7 @@ body {
 
 .leadership-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 2rem;
 }
 
@@ -4578,6 +4578,26 @@ body {
 
 .btn-lead-linkedin:hover {
     background: #005f93;
+    transform: translateY(-2px);
+    color: #ffffff;
+}
+
+.btn-lead-demo {
+    padding: 0.55rem 1rem;
+    border-radius: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    background: var(--primary-color);
+    color: #ffffff;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.btn-lead-demo:hover {
+    opacity: 0.9;
     transform: translateY(-2px);
     color: #ffffff;
 }

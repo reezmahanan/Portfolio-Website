@@ -40,7 +40,7 @@ Built entirely without heavy JavaScript frameworks, the site delivers near-insta
 - **Dynamic Metric Counters:** IntersectionObserver-powered counter animations showcasing completed projects, technical skills, and earned certifications.
 - **Categorized Skills Matrix:** Visual technology strips covering 25+ programming languages, frameworks, cloud platforms, databases, and testing tools.
 - **Featured Projects Showcase:** Responsive 2-column showcase highlighting flagship full-stack, enterprise, and machine learning applications.
-- **Expandable Repositories Drawer:** Interactive `<details>` drawer providing quick access to 13+ supplementary prototypes, academic submissions, and repositories.
+- **Expandable Repositories Drawer:** Interactive `<details>` drawer providing quick access to 14+ supplementary prototypes, academic submissions, and repositories.
 - **Open Source Evidence Hub:** Multi-tab switcher (SWOC, OSCG, OSCI, SSOC, GSSOC) with an interactive multi-slide viewer for verified documents, badges, and contribution proofs.
 - **Prioritized Credentials & Badges:** Dedicated verification tables highlighting SLIIT University AI/ML Engineer specializations, HackerRank verifications, and professional badges.
 - **Direct Resume Access:** One-click preview and download of the official curriculum vitae.
