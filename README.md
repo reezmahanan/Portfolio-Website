@@ -98,7 +98,7 @@ Organized into 9 distinct technical disciplines:
 - Programming Languages (Java, Python, JavaScript, TypeScript, Dart, PHP, C)
 - Machine Learning & Data Science (Scikit-Learn, Pandas, NumPy, LightGBM)
 - Frameworks & Runtimes (Spring Boot, React, Next.js, Angular, Flutter, Node.js, Express, Laravel)
-- Databases & Persistence (MySQL, MongoDB)
+- Databases & Persistence (MySQL, PostgreSQL, MongoDB)
 - Frontend & Styling (HTML5, CSS3, Tailwind CSS, Bootstrap)
 - Cloud, DevOps & Systems (AWS, Azure, Firebase, Docker, Linux)
 - Developer Tools & Testing (Git, GitHub, VS Code, IntelliJ IDEA, Postman, Google Colab, Selenium, TestNG)
